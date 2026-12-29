@@ -13,6 +13,10 @@ For concurrency bugs and invariants that tests cannot reach, `/create-formal-ver
 
 This port translates upstream's Cursor skills for Claude Code before installation. [Upstream's Claude Code install](https://github.com/cursor/plugins/tree/ca782ed/harness/pstack/claude-code) asks agents to translate Cursor names at runtime, using extra tokens and relying on them to apply the mapping correctly. This port also adds a SessionStart hook that routes tasks to `poteto-mode`.
 
+## Start a new app in a Claude project
+
+This fork only. Copy the box in [`PROJECT-INSTRUCTIONS.md`](PROJECT-INSTRUCTIONS.md) into a new Claude project and describe the app. Claude reads [`START.md`](START.md) and sets up the app's repository with pstack in it.
+
 ## Install
 
 ### Any harness: npm or Homebrew
